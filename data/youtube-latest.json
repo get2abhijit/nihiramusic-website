@@ -1,8 +1,15 @@
 {
   "_help": "Written automatically by .github/workflows/youtube-sync.yml (tools/sync_youtube.py). Do not edit by hand; changes are overwritten. videos = latest uploads (Home). titles = YouTube titles for every videoId used in data/*.json, shown wherever you left a title empty. dates = upload date of those videos (a hint for filling in concert dates; the concert itself may have been earlier). playlists = videos of each playlist named by a 'playlistId' in data/*.json (Poetic Treasures, Originals, Playback and Covers sections).",
   "channelId": "UC46dtN9KIZspJ8__89BeSXw",
-  "updated": "2026-11-26T05:19:37Z",
+  "updated": "2026-12-03T05:26:55Z",
   "videos": [
+    {
+      "videoId": "vBbmmh7pwHM",
+      "title": "Paiyo ji maine (Live in Baroda)",
+      "published": "2026-12-02",
+      "thumbnail": "https://i3.ytimg.com/vi/vBbmmh7pwHM/hqdefault.jpg",
+      "localThumbnail": "assets/img/yt/vBbmmh7pwHM.jpg"
+    },
     {
       "videoId": "wXXZ9fYPawE",
       "title": "Bheti laage jeeva (Live In Baroda)",
@@ -100,13 +107,6 @@
       "published": "2026-08-25",
       "thumbnail": "https://i4.ytimg.com/vi/_cYFg-9mYf8/hqdefault.jpg",
       "localThumbnail": "assets/img/yt/_cYFg-9mYf8.jpg"
-    },
-    {
-      "videoId": "V9JQ6qCpOco",
-      "title": "Na jane Kyun | Keys and Conversations| Nihira Joshi| Manan Mehta",
-      "published": "2026-08-18",
-      "thumbnail": "https://i3.ytimg.com/vi/V9JQ6qCpOco/hqdefault.jpg",
-      "localThumbnail": "assets/img/yt/V9JQ6qCpOco.jpg"
     }
   ],
   "titles": {
@@ -214,6 +214,7 @@
     "v1LNazMcLUE": "Shankar Maharaj Aarati",
     "v1fiI8H6CSQ": "Rock N Roll Medley| Live concert",
     "vAzuLtM1Ei8": "The experience of recording Shaan dada for Ishq Manayein Kya!!!",
+    "vBbmmh7pwHM": "Paiyo ji maine (Live in Baroda)",
     "wMMXzML-zS8": "Kalbhairavashtak Stotra",
     "wXXZ9fYPawE": "Bheti laage jeeva (Live In Baroda)",
     "x7prW7at-Mg": "Shaan dada talking about our forthcoming song: Ishq Manayein Kya!!!",
@@ -292,6 +293,7 @@
     "pRp38QCDN6s": "2022-05-28",
     "v1LNazMcLUE": "2026-06-11",
     "vAzuLtM1Ei8": "2026-10-27",
+    "vBbmmh7pwHM": "2026-12-02",
     "wMMXzML-zS8": "2025-11-12",
     "wXXZ9fYPawE": "2026-11-24",
     "x7prW7at-Mg": "2026-10-06",
@@ -300,6 +302,13 @@
   },
   "playlists": {
     "PLQ_rmkCpHU8rsUTAvaTwyn-8Rafjm7t3H": [
+      {
+        "videoId": "vBbmmh7pwHM",
+        "title": "Paiyo ji maine (Live in Baroda)",
+        "published": "2026-12-02",
+        "thumbnail": "https://i3.ytimg.com/vi/vBbmmh7pwHM/hqdefault.jpg",
+        "localThumbnail": "assets/img/yt/vBbmmh7pwHM.jpg"
+      },
       {
         "videoId": "A45q8fwuS1Y",
         "title": "Bhavani Dayani | Bhajan | Riyaz session",
