@@ -1,7 +1,7 @@
 {
   "_help": "Written automatically by .github/workflows/youtube-sync.yml (tools/sync_youtube.py). Do not edit by hand; changes are overwritten. videos = latest uploads (Home). titles = YouTube titles for every videoId used in data/*.json, shown wherever you left a title empty. dates = upload date of those videos (a hint for filling in concert dates; the concert itself may have been earlier). playlists = videos of each playlist named by a 'playlistId' in data/*.json (Poetic Treasures, Originals, Playback and Covers sections).",
   "channelId": "UC46dtN9KIZspJ8__89BeSXw",
-  "updated": "2026-12-03T05:26:55Z",
+  "updated": "2026-12-08T05:19:01Z",
   "videos": [
     {
       "videoId": "vBbmmh7pwHM",
@@ -275,6 +275,7 @@
     "c8-PhXey9v4": "2024-04-04",
     "cIUE689lwIU": "2026-10-14",
     "e6K49l_6b08": "2022-12-10",
+    "eT8txGBAZ9I": "2024-03-21",
     "fK-8R7VgnXo": "2026-11-24",
     "fUISyuUsb9c": "2024-03-24",
     "fj2hNnuZgpA": "2014-11-11",
