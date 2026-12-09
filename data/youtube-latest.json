@@ -1,8 +1,15 @@
 {
   "_help": "Written automatically by .github/workflows/youtube-sync.yml (tools/sync_youtube.py). Do not edit by hand; changes are overwritten. videos = latest uploads (Home). titles = YouTube titles for every videoId used in data/*.json, shown wherever you left a title empty. dates = upload date of those videos (a hint for filling in concert dates; the concert itself may have been earlier). playlists = videos of each playlist named by a 'playlistId' in data/*.json (Poetic Treasures, Originals, Playback and Covers sections).",
   "channelId": "UC46dtN9KIZspJ8__89BeSXw",
-  "updated": "2026-12-08T05:19:01Z",
+  "updated": "2026-12-09T05:22:45Z",
   "videos": [
+    {
+      "videoId": "yAQm7z5Fhuk",
+      "title": "Om Namoji aadya (Live in Baroda)",
+      "published": "2026-12-08",
+      "thumbnail": "https://i2.ytimg.com/vi/yAQm7z5Fhuk/hqdefault.jpg",
+      "localThumbnail": "assets/img/yt/yAQm7z5Fhuk.jpg"
+    },
     {
       "videoId": "vBbmmh7pwHM",
       "title": "Paiyo ji maine (Live in Baroda)",
@@ -100,13 +107,6 @@
       "published": "2026-09-01",
       "thumbnail": "https://i4.ytimg.com/vi/Cjozg33TXio/hqdefault.jpg",
       "localThumbnail": "assets/img/yt/Cjozg33TXio.jpg"
-    },
-    {
-      "videoId": "_cYFg-9mYf8",
-      "title": "Phir Dekhiye",
-      "published": "2026-08-25",
-      "thumbnail": "https://i4.ytimg.com/vi/_cYFg-9mYf8/hqdefault.jpg",
-      "localThumbnail": "assets/img/yt/_cYFg-9mYf8.jpg"
     }
   ],
   "titles": {
@@ -218,6 +218,7 @@
     "wMMXzML-zS8": "Kalbhairavashtak Stotra",
     "wXXZ9fYPawE": "Bheti laage jeeva (Live In Baroda)",
     "x7prW7at-Mg": "Shaan dada talking about our forthcoming song: Ishq Manayein Kya!!!",
+    "yAQm7z5Fhuk": "Om Namoji aadya (Live in Baroda)",
     "zGV4uN2tB4E": "Tu Jarashi | Lyrical Song | What's Up Lagna | Nilesh Moharir | Vaibhav Tatwawaadi, Prarthana Behere",
     "zXYDy1m2G50": "Chal Re Mana Jaau (From \"Ata Thambaycha Naay\")"
   },
@@ -298,11 +299,19 @@
     "wMMXzML-zS8": "2025-11-12",
     "wXXZ9fYPawE": "2026-11-24",
     "x7prW7at-Mg": "2026-10-06",
+    "yAQm7z5Fhuk": "2026-12-08",
     "zGV4uN2tB4E": "2017-11-23",
     "zXYDy1m2G50": "2025-04-29"
   },
   "playlists": {
     "PLQ_rmkCpHU8rsUTAvaTwyn-8Rafjm7t3H": [
+      {
+        "videoId": "yAQm7z5Fhuk",
+        "title": "Om Namoji aadya (Live in Baroda)",
+        "published": "2026-12-08",
+        "thumbnail": "https://i2.ytimg.com/vi/yAQm7z5Fhuk/hqdefault.jpg",
+        "localThumbnail": "assets/img/yt/yAQm7z5Fhuk.jpg"
+      },
       {
         "videoId": "vBbmmh7pwHM",
         "title": "Paiyo ji maine (Live in Baroda)",
