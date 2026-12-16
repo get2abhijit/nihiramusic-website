@@ -1,8 +1,15 @@
 {
   "_help": "Written automatically by .github/workflows/youtube-sync.yml (tools/sync_youtube.py). Do not edit by hand; changes are overwritten. videos = latest uploads (Home). titles = YouTube titles for every videoId used in data/*.json, shown wherever you left a title empty. dates = upload date of those videos (a hint for filling in concert dates; the concert itself may have been earlier). playlists = videos of each playlist named by a 'playlistId' in data/*.json (Poetic Treasures, Originals, Playback and Covers sections).",
   "channelId": "UC46dtN9KIZspJ8__89BeSXw",
-  "updated": "2026-12-09T05:22:45Z",
+  "updated": "2026-12-16T05:18:17Z",
   "videos": [
+    {
+      "videoId": "-H0oxNTYNyQ",
+      "title": "Pandurang kanti (Live in Baroda)",
+      "published": "2026-12-15",
+      "thumbnail": "https://i2.ytimg.com/vi/-H0oxNTYNyQ/hqdefault.jpg",
+      "localThumbnail": "assets/img/yt/-H0oxNTYNyQ.jpg"
+    },
     {
       "videoId": "yAQm7z5Fhuk",
       "title": "Om Namoji aadya (Live in Baroda)",
@@ -100,17 +107,11 @@
       "published": "2026-09-08",
       "thumbnail": "https://i3.ytimg.com/vi/fpP3as4NFY4/hqdefault.jpg",
       "localThumbnail": "assets/img/yt/fpP3as4NFY4.jpg"
-    },
-    {
-      "videoId": "Cjozg33TXio",
-      "title": "Sajde (live) Ft. Pulse Parindey",
-      "published": "2026-09-01",
-      "thumbnail": "https://i4.ytimg.com/vi/Cjozg33TXio/hqdefault.jpg",
-      "localThumbnail": "assets/img/yt/Cjozg33TXio.jpg"
     }
   ],
   "titles": {
     "-BGYI-9OEyg": "Nakalat Vinale Jate Jaale - Full Song - Sanshaykallol - Ankush Chaudhari, Kshiti Jog",
+    "-H0oxNTYNyQ": "Pandurang kanti (Live in Baroda)",
     "04lq9P_EQwc": "Ishq Manayein Kya (Duet version)  Nihira Joshi | Shaan | Manoj Yadav| Tanmay Pawar|",
     "1nFsfdmOAxI": "That's how I wish to go| Nihira Joshi| Aahna Anaya| Poetic Thursdays",
     "3-wWQadVPw0": "Nirmohiya| Live at London| Original song",
@@ -224,6 +225,7 @@
   },
   "dates": {
     "-BGYI-9OEyg": "2013-03-22",
+    "-H0oxNTYNyQ": "2026-12-15",
     "04lq9P_EQwc": "2026-10-09",
     "1nFsfdmOAxI": "2024-04-26",
     "39VnOFFUYRE": "2025-07-06",
