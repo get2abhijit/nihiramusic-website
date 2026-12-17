@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-17: Page-view total in the footer
+- Small "N page views" line in the footer (assets/js/core.js, style.css), loaded from GoatCounter (`pageviews` in data/site.json; hidden if empty, if GoatCounter public counts are off, or if the request fails). Privacy policy section 5 mentions it.
+- Needs GoatCounter Settings > "Allow adding visitor counts on your site" enabled.
+- Changed: assets/js/core.js, assets/css/style.css, data/site.json, data/legal.json, tools/validate_data.py.
+
 ## 2026-12-17: GoatCounter visitor counter (roadmap deviation, owner request; affects the M6 "privacy-friendly analytics" backlog item)
 - Added the GoatCounter script (`https://nihiramusic.goatcounter.com/count`) to the `<head>` of every page (13 HTML files, right after the `main.js` line, outside the generated head block, so `build_seo.py` keeps it).
 - GoatCounter sets no cookies and stores no personal profiles, but it is a third-party request (gc.zgo.at) on every page view.

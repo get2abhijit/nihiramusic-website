@@ -143,6 +143,7 @@ SITE = {
                                 "children": F(("list", ("obj", {"id": F("id"), "label": F("str", True),
                                                                 "path": F("navpath", True)})))})), True),
     "footerLinks": F(("list", ("obj", {"label": F("str", True), "path": F("path", True)}))),
+    "pageviews": F(("obj", {"counterUrl": F("url"), "label": F("str")})),
     "social": F(("list", ("obj", {"name": F("str", True), "url": F("url", True),
                                   "icon": F(("enum", ["youtube", "instagram", "facebook", "x", "spotify",
                                                       "soundcloud", "link"]), True)}))),

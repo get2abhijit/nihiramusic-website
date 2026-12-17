@@ -314,7 +314,23 @@ export function renderLayout(site, pageId) {
           icon('youtube'), site.subscribeLabel || 'Subscribe on YouTube') : null),
       h('div', { class: 'site-footer__legal' },
         h('p', {}, `© ${year} ${site.copyrightName || site.siteName}`),
+        h('p', { class: 'site-footer__views', hidden: true }),
         h('ul', { class: 'site-footer__links' }, (site.footerLinks || []).map((l) =>
           h('li', {}, h('a', { href: url(l.path) }, l.label)))))));
+    showPageViews(footer.querySelector('.site-footer__views'), site.pageviews);
   }
+}
+
+/* Small public page-view total in the footer (GoatCounter). Stays hidden if the address is empty,
+   public counts are not enabled in GoatCounter, or the request fails. */
+async function showPageViews(el, cfg) {
+  if (!el || !cfg || !cfg.counterUrl) return;
+  try {
+    const res = await fetch(cfg.counterUrl, { credentials: 'omit' });
+    if (!res.ok) return;
+    const data = await res.json();
+    if (!data || !data.count) return;
+    el.textContent = `${data.count} ${cfg.label || 'page views'}`;
+    el.hidden = false;
+  } catch (e) { /* counter is optional */ }
 }
