@@ -42,6 +42,9 @@ validator (auto-generated file: validate shape only) and keep it out of the Page
 - M4: Home bio "Based primarily in India" (was "Based in Germany"); Nirmohiya award = 18th Independent Music Awards (The IMAs), verified: Best Adult Contemporary Song nominee (nominees 2020-04-09, winners announced 2020-04-28); Na Chedo Hamein released 2018-06-03; Poetic Treasures = YouTube playlist "Poetic Thursdays" (PLQ_rmkCpHU8o418EPqbPcQE5V5WsH8Mjj); linked calendar works.
 - M3: London show 2023-04-22 at The Bhavan confirmed. Nirmohiya award wording "Independent Music Awards, USA". Rule 34 concert venue: Rule34, Goregaon, Mumbai. Structured data names: site "The Sound of (Nihira)Music", artist "Nihira Joshi" (alternateName "Nihira Joshi-Deshpande").
 
+## After GoatCounter (2026-12-17)
+- GoatCounter added to all pages; privacy policy updated (section 5, "In short", meta descriptions). Open: have the new wording checked by a lawyer.
+
 ## Open items after M6b (owner)
 - **Upload the ZIP, then run Actions → Calendar sync once** (existing events get formatting and buttons only after the next sync). Check one event whose calendar description has a booking link.
 - **Press kit**: add photo credits, confirm the three photos are approved for press, optional facts and a one-page PDF. The booking text is a neutral draft.
@@ -145,4 +148,4 @@ https://www.youtube.com/playlist?list=PLQ_rmkCpHU8omXI3xmCsta60n-LsyHiQr (Nihira
 
 ## M6 backlog candidates
 Proposed first (owner picks): 1. performance round 2 (after HTTPS + local images: measure, then trim requests, fonts, hero), 2. press-kit / booking page, 3. e-mail hardening (SPF/DKIM/DMARC tightening, possible move to another mail provider; deferred from M5 by owner).
-Others: photo gallery, multilingual switch (EN/MR/HI), newsletter via external service, privacy-friendly analytics (only if asked; needs a privacy-policy update first), accessibility round 2, separate addresses per tab (e.g. /covers/ghazals/) for search engines.
+Others: photo gallery, multilingual switch (EN/MR/HI), newsletter via external service, privacy-friendly analytics (GoatCounter added 2026-12-17; privacy policy updated; legal review of the wording still open), accessibility round 2, separate addresses per tab (e.g. /covers/ghazals/) for search engines.

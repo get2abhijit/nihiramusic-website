@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-17: GoatCounter visitor counter (roadmap deviation, owner request; affects the M6 "privacy-friendly analytics" backlog item)
+- Added the GoatCounter script (`https://nihiramusic.goatcounter.com/count`) to the `<head>` of every page (13 HTML files, right after the `main.js` line, outside the generated head block, so `build_seo.py` keeps it).
+- GoatCounter sets no cookies and stores no personal profiles, but it is a third-party request (gc.zgo.at) on every page view.
+- Privacy policy updated at the owner's request: new section "5. Visitor statistics (GoatCounter)" (later sections renumbered 6-11), "In short" list and `/privacy-policy/` meta descriptions corrected, "Last updated: 17 December 2026". Wording written by Claude from GoatCounter's public GDPR page, not reviewed by a lawyer: recommended before relying on it.
+- Changed: all *.html files; data/legal.json; README.md (privacy notes); docs/ROADMAP.md; docs/CHANGELOG.md.
+
 ## 2026-11-26: Featured = latest, shorter cards, simpler menu, Performances filters
 - **Featured is automatic** (Films, Title tracks, Originals, every Covers tab): the newest entry of a tab is the large card; manual `featured` pins are gone (a leftover one is ignored and flagged by `validate_data.py`).
 - **Small cards stay short**: name, film and award line only; year, credits and description show on the large card.

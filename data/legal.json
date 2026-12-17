@@ -55,7 +55,7 @@
       },
       {
         "type": "p",
-        "text": "*Last updated: 1 November 2026*"
+        "text": "*Last updated: 17 December 2026*"
       },
       {
         "type": "h3",
@@ -72,7 +72,8 @@
       {
         "type": "ul",
         "items": [
-          "No cookies, no analytics, no advertising, no tracking.",
+          "No cookies, no advertising, no tracking across websites.",
+          "Visits are counted with GoatCounter, a privacy-friendly statistics service (no cookies, aggregated figures only).",
           "No forms, no user accounts, no newsletter, no payments.",
           "Fonts, images and video preview pictures are served from this website itself.",
           "YouTube videos load only after you click play.",
@@ -97,7 +98,15 @@
       },
       {
         "type": "h3",
-        "text": "5. Calendar"
+        "text": "5. Visitor statistics (GoatCounter)"
+      },
+      {
+        "type": "p",
+        "text": "We count visits with GoatCounter, a privacy-friendly web statistics service, https://www.goatcounter.com. It does not use cookies and does not follow you across websites. When a page loads, your browser requests a small script from gc.zgo.at and sends the page view to nihiramusic.goatcounter.com; as with any web request, your IP address is transmitted for this. According to GoatCounter, it keeps only aggregated figures (for example how often a page is viewed and which browsers are used) and does not store IP addresses or the full browser identification. We use the figures to see which pages are of interest and to improve the website. Legal basis: Art. 6 (1) (f) GDPR (our legitimate interest in understanding how the website is used). You can object at any time with effect for the future, for example by blocking the script in your browser or with a content blocker; the website works the same without it. Details: https://www.goatcounter.com/gdpr"
+      },
+      {
+        "type": "h3",
+        "text": "6. Calendar"
       },
       {
         "type": "p",
@@ -105,7 +114,7 @@
       },
       {
         "type": "h3",
-        "text": "6. Links to other websites"
+        "text": "7. Links to other websites"
       },
       {
         "type": "p",
@@ -113,7 +122,7 @@
       },
       {
         "type": "h3",
-        "text": "7. E-mail"
+        "text": "8. E-mail"
       },
       {
         "type": "p",
@@ -121,7 +130,7 @@
       },
       {
         "type": "h3",
-        "text": "8. Processing outside the EU and India"
+        "text": "9. Processing outside the EU and India"
       },
       {
         "type": "p",
@@ -129,7 +138,7 @@
       },
       {
         "type": "h3",
-        "text": "9. Your rights"
+        "text": "10. Your rights"
       },
       {
         "type": "p",
@@ -137,7 +146,7 @@
       },
       {
         "type": "h3",
-        "text": "10. Changes"
+        "text": "11. Changes"
       },
       {
         "type": "p",

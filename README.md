@@ -389,10 +389,10 @@ Optional, in `data/site.json` → `calendar`: `publicUrl` (link "Open the calend
 - The Imprint & Privacy Policy and the Terms of Use live in `data/legal.json` (updated 2026-11-01 for
   Nihiramusic Entertainment LLP; previous texts in `docs/legal/`, review notes in
   `docs/legal/LEGAL-REVIEW-2026-11.md`). Facts such as address or phone may be updated; change the wording
-  only after legal advice. If the website gets a newsletter, a form, analytics or a shop, the privacy policy
+  only after legal advice. If the website gets a newsletter, a form, further analytics or a shop, the privacy policy
   must be updated first.
 
-- No cookies, no analytics, no forms.
+- No cookies, no forms. Visitor counting uses GoatCounter (script in the `<head>` of every `*.html` page; stats at https://nihiramusic.goatcounter.com). It sets no cookies; the privacy policy (`data/legal.json`, section 5) describes it. A new page must get the same two-line script copied from an existing page.
 - Fonts are stored in `assets/fonts/` (no request to Google).
 - The calendar buttons contact Google/Apple/Microsoft only when a visitor clicks them.
 - YouTube videos only load after a visitor clicks play, from `youtube-nocookie.com`. Thumbnails come from `assets/img/yt/` once the sync or `localize_assets.py` has copied them; until then from YouTube's image server (no cookies).
