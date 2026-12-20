@@ -189,4 +189,119 @@ DESCRIPTION:Jivalaga- Ek Sangitmay Premkatha is a musical love story narrat
  okmyshow.com/events/jivalaga-ek-sangitmay-prem-katha/etlqdz6vnh
 URL:https://nihiramusic.in/events/#cal-9dd644459c
 END:VEVENT
+BEGIN:VEVENT
+UID:cal-188e843e4c@nihiramusic.in
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Private function Mumbai
+URL:https://nihiramusic.in/events/#cal-188e843e4c
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-1cb14a6e33@nihiramusic.in
+DTSTAMP:20270115T000000Z
+DTSTART:20270115T141500Z
+DTEND:20270115T150000Z
+SUMMARY:Theatre show
+LOCATION:Master Deenanath Mangeshkar Natyagriha\, 4R2V+6W6\, Natvarya Datta
+  Bhat Rd\, Park Road\, Agarwal Market\, Vile Parle East\, Vile Parle\, Mum
+ bai\, Maharashtra 400057\, India
+URL:https://nihiramusic.in/events/#cal-1cb14a6e33
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-873f3b1148@nihiramusic.in
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Ghazal Concert
+URL:https://nihiramusic.in/events/#cal-873f3b1148
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-77b24eeb06@nihiramusic.in
+DTSTAMP:20270126T000000Z
+DTSTART:20270126T140000Z
+DTEND:20270126T150000Z
+SUMMARY:Theatre concert
+LOCATION:Savarkar Auditorium\, E-11\, Shivaji Park\, Veer Savarkar Marg\, O
+ ld Cadel Rd\, Shivaji Park\, Dadar West\, Dadar\, Mumbai\, Maharashtra 400
+ 028\, India
+URL:https://nihiramusic.in/events/#cal-77b24eeb06
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-a9ea736eec@nihiramusic.in
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Corporate event in Mumbai
+URL:https://nihiramusic.in/events/#cal-a9ea736eec
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-2883ce7f32@nihiramusic.in
+DTSTAMP:20270131T000000Z
+DTSTART:20270131T150000Z
+DTEND:20270131T160000Z
+SUMMARY:Marathi Baithak Concert
+LOCATION:Sangli\, Maharashtra\, India
+URL:https://nihiramusic.in/events/#cal-2883ce7f32
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-eee57ea285@nihiramusic.in
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Wedding concert
+LOCATION:Mumbai
+URL:https://nihiramusic.in/events/#cal-eee57ea285
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-e89bc0c4fc@nihiramusic.in
+DTSTAMP:20270206T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Mehfil e Ghazal
+LOCATION:Taj Lands End\, Mumbai\, B.J. Rd\, opp. ICICI Bank\, Mount Mary\, 
+ Bandra West\, Mumbai\, Maharashtra 400050\, India
+DESCRIPTION:A fund raising event organised by CS Infocomm and Swarsparsh\, 
+ this concert is a Ghazal Baithak wherein Nihira Joshi will be performing a
+ longside senior artists like Suresh Wadkar ji and Kaushiki Chakraborty ji 
+ and contemporaries like Priyanka Barve and Rajyog Dhuri.
+URL:https://nihiramusic.in/events/#cal-e89bc0c4fc
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-a2af4f4fce@nihiramusic.in
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Wedding Concert
+LOCATION:Mumbai
+URL:https://nihiramusic.in/events/#cal-a2af4f4fce
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-2b6cbba96d@nihiramusic.in
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Wedding concert
+LOCATION:Vapi\, Gujarat\, India
+URL:https://nihiramusic.in/events/#cal-2b6cbba96d
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-2e360f44b5@nihiramusic.in
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Nakshatranche Dene
+LOCATION:Sri Shanmukhananda Chandrasekarendra Saraswathi Auditorium\, Sion\
+ , Mumbai\, Maharashtra\, India
+URL:https://nihiramusic.in/events/#cal-2e360f44b5
+END:VEVENT
+BEGIN:VEVENT
+UID:cal-30e52dfb61@nihiramusic.in
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:KahaNI (Nihira Joshi's all original music live set)
+LOCATION:Mumbai
+URL:https://nihiramusic.in/events/#cal-30e52dfb61
+END:VEVENT
 END:VCALENDAR
