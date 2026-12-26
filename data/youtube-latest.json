@@ -1,8 +1,15 @@
 {
   "_help": "Written automatically by .github/workflows/youtube-sync.yml (tools/sync_youtube.py). Do not edit by hand; changes are overwritten. videos = latest uploads (Home). titles = YouTube titles for every videoId used in data/*.json, shown wherever you left a title empty. dates = upload date of those videos (a hint for filling in concert dates; the concert itself may have been earlier). playlists = videos of each playlist named by a 'playlistId' in data/*.json (Poetic Treasures, Originals, Playback and Covers sections).",
   "channelId": "UC46dtN9KIZspJ8__89BeSXw",
-  "updated": "2026-12-16T05:18:17Z",
+  "updated": "2026-12-26T05:18:27Z",
   "videos": [
+    {
+      "videoId": "x-B-IpJK2Nw",
+      "title": "Adhuri ek kahaani. (Live in Jivalaga)",
+      "published": "2026-12-22",
+      "thumbnail": "https://i1.ytimg.com/vi/x-B-IpJK2Nw/hqdefault.jpg",
+      "localThumbnail": "assets/img/yt/x-B-IpJK2Nw.jpg"
+    },
     {
       "videoId": "-H0oxNTYNyQ",
       "title": "Pandurang kanti (Live in Baroda)",
@@ -100,13 +107,6 @@
       "published": "2026-09-15",
       "thumbnail": "https://i3.ytimg.com/vi/BKrjHQREAxI/hqdefault.jpg",
       "localThumbnail": "assets/img/yt/BKrjHQREAxI.jpg"
-    },
-    {
-      "videoId": "fpP3as4NFY4",
-      "title": "Tajmahal me aa jana (Live at Khazana Festival)",
-      "published": "2026-09-08",
-      "thumbnail": "https://i3.ytimg.com/vi/fpP3as4NFY4/hqdefault.jpg",
-      "localThumbnail": "assets/img/yt/fpP3as4NFY4.jpg"
     }
   ],
   "titles": {
@@ -218,6 +218,7 @@
     "vBbmmh7pwHM": "Paiyo ji maine (Live in Baroda)",
     "wMMXzML-zS8": "Kalbhairavashtak Stotra",
     "wXXZ9fYPawE": "Bheti laage jeeva (Live In Baroda)",
+    "x-B-IpJK2Nw": "Adhuri ek kahaani. (Live in Jivalaga)",
     "x7prW7at-Mg": "Shaan dada talking about our forthcoming song: Ishq Manayein Kya!!!",
     "yAQm7z5Fhuk": "Om Namoji aadya (Live in Baroda)",
     "zGV4uN2tB4E": "Tu Jarashi | Lyrical Song | What's Up Lagna | Nilesh Moharir | Vaibhav Tatwawaadi, Prarthana Behere",
@@ -300,6 +301,7 @@
     "vBbmmh7pwHM": "2026-12-02",
     "wMMXzML-zS8": "2025-11-12",
     "wXXZ9fYPawE": "2026-11-24",
+    "x-B-IpJK2Nw": "2026-12-22",
     "x7prW7at-Mg": "2026-10-06",
     "yAQm7z5Fhuk": "2026-12-08",
     "zGV4uN2tB4E": "2017-11-23",
